@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="aOGFrZ_QNYa5e-e53B6nP9MIl79THphJHy2h5-JCBEU" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Ganesh Secondary School | Nuwakot</title>
+    
+    <style>
+        /* General & Animations */
+        body { margin:0; font-family: 'Segoe UI', Arial, sans-serif; background:#f0f2f5; color: #333; line-height:1.6; scroll-behavior: smooth; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { transform: translateY(30px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        /* Header */
+        header { background:#0d47a1; color:white; text-align:center; padding:40px 15px; border-bottom: 8px solid #ffd600; animation: fadeIn 1s; }
+        .school-logo { width: 110px; height: 130px; border-radius: 50%; background: white; padding: 5px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+
+        /* Nav */
+        nav { background:#1565c0; text-align:center; position: sticky; top: 0; z-index: 1000; padding: 10px; }
+        nav a { color:white; padding:10px 15px; text-decoration:none; font-weight: 600; transition: 0.3s; }
+        nav a:hover { background:#0d47a1; border-radius: 5px; }
+
+        /* Section Styling */
+        section { max-width: 1000px; margin: 25px auto; padding: 30px; background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); animation: slideUp 0.8s ease-out; }
+        h2 { color: #0d47a1; border-left: 5px solid #ffd600; padding-left: 15px; }
+
+        /* Teacher Grid */
+        .teacher-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; }
+        .teacher-card { background: #f9f9f9; padding: 15px; border-radius: 10px; text-align: center; border: 1px solid #eee; transition: 0.3s; }
+        .teacher-card:hover { transform: translateY(-5px); border-color: #0d47a1; }
+        .teacher-card img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 2px solid #0d47a1; margin-bottom: 10px; }
+
+        /* Gallery */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .gallery img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; transition: 0.4s; }
+        .gallery img:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+        /* Developer Section */
+        .dev-box { display: flex; align-items: center; gap: 20px; background: #e3f2fd; padding: 20px; border-radius: 15px; }
+        .dev-img { width: 120px; height: 150px; border-radius: 10px; object-fit: cover; border: 3px solid white; }
+
+        /* Form Styling */
+        input, textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+        button { background: #2e7d32; color: white; padding: 14px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-weight: bold; transition: 0.3s; }
+        button:hover { background: #1b5e20; transform: scale(1.02); }
+
+        footer { background:#0d47a1; color:white; text-align:center; padding:25px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://i.imgur.com/8QO9T9l.jpeg" alt="Logo" class="school-logo">
+    <h1>Shree Ganesh Secondary School</h1>
+    <p>Suryagadhi-4, Ratmate, Nuwakot | Estd: 2035 BS</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#teachers">Teachers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#admission">Admission</a>
+</nav>
+
+<section id="teachers">
+    <h2>Our Teachers</h2>
+    <div class="teacher-grid">
+        <div class="teacher-card">
+            <img src="https://i.imgur.com/vHqY7Gv.png" alt="Upendra Thapa"><p>Upendra Thapa</p>
+        </div>
+        <div class="teacher-card">
+            <img src="https://i.imgur.com/fAIsDqS.jpeg" alt="Sita Tamang"><p>Sita Tamang</p>
+        </div>
+        <div class="teacher-card">
+            <img src="https://via.placeholder.com/100?text=No+Photo" alt="Keshar Adhikari"><p>Keshar Adhikari</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>School Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1523050853064-88989b99f9a7?w=400" alt="Pic 1">
+        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400" alt="Pic 2">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400" alt="Pic 3">
+    </div>
+</section>
+
+<section id="developer">
+    <h2>Developed By</h2>
+    <div class="dev-box">
+        <img src="https://i.imgur.com/YUR39rA.png" alt="Sirjan Bhattarai" class="dev-img">
+        <div>
+            <h3>Sirjan Bhattarai</h3>
+            <p>Web Designer & Class 11 Student. I create digital solutions for my community.</p>
+        </div>
+    </div>
+</section>
+
+<section id="admission">
+    <h2>Admission Inquiry</h2>
+    <form action="https://formspree.io/f/xgonldyb" method="POST">
+        <input type="text" name="student_name" placeholder="Student Name" required>
+        <input type="text" name="class" placeholder="Applying for Class" required>
+        <input type="email" name="_replyto" placeholder="Your Email (Contact)" required>
+        <textarea name="message" rows="4" placeholder="Address & Other Details" required></textarea>
+        <button type="submit">Submit Inquiry</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Shree Ganesh Secondary School</p>
+    <p>Website Designed by: <span style="color: #ffd600;">Sirjan Bhattarai</span></p>
+</footer>
+
+</body>
+</html>
+
